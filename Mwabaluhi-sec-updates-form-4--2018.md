@@ -1,0 +1,2 @@
+Welcome to the mwabaluhi-sec-form-4-2018 wiki!
+wapemdwa rafiki zangu tumepatwa na msiba kwa mmoja kati ya mwanafunzi mwezetu salima jafari aliyefiwa na mama yake, hivyo nawaomba kutoa rambi rambi zetu kwaaji ya kumfaliji rafiki yetu. na pesa hii itakusanywa kwa yule aliye karibu na nyumbani wapendwa huwa na hili kisha kutakuwa na siku ya kwenda kumtembelea rafiki yetu by Gabriel chelele 
